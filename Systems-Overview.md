@@ -2,9 +2,9 @@
 
 A high-level look at the microservices, background workers, and external integrations making up the application.
 
-## 🛠️ Core Services
+## Core Services
 The source document can be found here:
-👉 **[docs/systems-overview.md](../blob/main/docs/systems-overview.md)**
+**[docs/systems-overview.md](../blob/main/docs/systems-overview.md)**
 
 ### Major System Changes
 If you are returning to the codebase after a while, please review the changelog of our system topology:
