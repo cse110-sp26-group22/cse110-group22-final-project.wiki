@@ -2,7 +2,7 @@
 
 We use ADRs to document large architectural decisions, why they were made, and what alternatives were considered.
 
-## 📄 Active Records
+## Active Records
 
 ### [001-scroing-system.md](../blob/main/docs/ADR/001-scroing-system.md)
 * **Context:** Documents the scoring engine logic, algorithms, and how point calculations are processed.
@@ -13,4 +13,4 @@ We use ADRs to document large architectural decisions, why they were made, and w
 * **Status:** Accepted
 
 ---
-💡 *To create a new ADR, please use the template in the repository and increment the prefix number.*
+ *To create a new ADR, please use the template in the repository and increment the prefix number.*
