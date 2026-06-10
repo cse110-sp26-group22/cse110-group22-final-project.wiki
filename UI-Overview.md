@@ -11,7 +11,7 @@ The structure of these screens is discussed in detail here:
 ## Component Descriptions
 
 The high-level documentation and purpose of each of our components can be found here:
-**[docs/ui-hierarchy.md](../blob/main/src/final/js/ui/docs/ui-docs.md)**
+**[docs/ui-docs.md](../blob/main/src/final/js/ui/docs/ui-docs.md)**
 
 For further information, consult the JSDocs associated with each component.
 
