@@ -2,7 +2,7 @@
 
 ## UI Team
 
-The UI team's incorporates a set of coding conventions to ensure components remain modular.
+The UI team incorporates a set of coding conventions to ensure components remain modular.
 
 The document describing these conventions can be found here:
 **[frontend-conventions](../blob/main/src/sample/README.md)**
